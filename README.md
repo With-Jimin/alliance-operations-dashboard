@@ -1,5 +1,7 @@
 # Alliance Operations — Portfolio Demo
 
+**[웹 대시보드 바로가기](https://alliance-operations-dashboard.streamlit.app/)**
+
 약 100명의 멤버 정보를 관리하고 이벤트 참가 명단과 팀 편성을 정리하는 반복 업무를 줄이기 위해 AI 기반 연맹 운영 자동화 시스템을 구축했습니다. n8n과 Gemini API를 활용한 스크린샷 데이터 추출부터 Google Sheets, Apps Script를 통한 데이터 갱신까지 연결하고, 운영 결과를 한눈에 확인할 수 있도록 Streamlit 대시보드를 구현했습니다.
 
 이 저장소는 실제 운영 시스템에서 분리한 읽기 전용 포트폴리오 데모입니다. 가명 처리된 운영 기록을 사용하며, 운영용 자동화 워크플로우를 실행하거나 원본 데이터를 변경하지 않습니다.

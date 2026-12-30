@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.private/
+.streamlit/secrets.toml
+credentials*.json
+client_secret*.json
+*token*.json
+*.hex
+*.seed
+*.pem
+*identity_mapping*.json
+*.xlsx
+*.xls
+.DS_Store
